@@ -7,6 +7,8 @@
   * [OMSSA-csv](OMSSAcsv)
   * [SpectraST-xls](SpectraSTxls)
   * [Proteome Discoverer](ProteomeDiscoverer)
+  * [mzIdentML](MzIdentMlDAO)
+  * [mzXML](MzXmlDAO)
 * [Quantitative data](QuantitativeMzTabFiles)
 * [Gel based data](GelBasedData)
 * [Integrating PRIDE Converter](IntegratingPrideConverter)
