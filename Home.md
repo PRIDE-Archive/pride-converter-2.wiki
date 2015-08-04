@@ -1,7 +1,7 @@
 #Introduction
 
 PRIDE Converter 2 is a complete rewrite of the previous version.
-Supported Formats
+#Supported Formats
 
 Currently, PRIDE Converter 2 supports the following MS data formats:
 
