@@ -7,19 +7,19 @@ Currently, PRIDE Converter 2 supports the following MS data formats:
 
 Format|Type
 --- | --- | ---
-Mascot | .dat Identifications + Spectra
-X!Tandem | Identifications + (processed spectra). Can process additional peak list files for spectra
-mzIdentML | Identifications + spectra in additional file
-OMSSA | Identifications + Spectra
+[Mascot .dat](MascotDatDAO) |  Identifications + Spectra
+[X!Tandem](XTandemDAO) | Identifications + (processed spectra). Can process additional peak list files for spectra
+[mzIdentML](MzIdentMlDAO) | Identifications + spectra in additional file
+[OMSSA](OmxDAO) | Identifications + Spectra
 dta | Spectra
 mgf | Spectra
 ms2 | Spectra
 mzML | Spectra
-mzXML | Spectra
+[mzXML](MzXmlDAO) | Spectra
 pkl | Spectra
-Crux-txt | Identifications + Spectra
-SpectraST-xls | Identifications + Spectra
-OMSSA-csv | Identifications + Spectra
+[Crux-txt](CruxTxt) | Identifications + Spectra
+[SpectraST-xls](SpectraSTxls) | Identifications + Spectra
+[OMSSA-csv](OMSSAcsv) | Identifications + Spectra
 
 #Supported additional data
 
