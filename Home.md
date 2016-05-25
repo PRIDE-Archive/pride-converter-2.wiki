@@ -1,6 +1,14 @@
 #Introduction
 
-PRIDE Converter 2 is a complete rewrite of the previous version.
+PRIDE Converter 2 is a complete rewrite of the previous version (PRIDE Converter).
+##How to build the tool
+The main directory for the converter tool is: https://github.com/PRIDE-Toolsuite/pride-converter-2/tree/master/pride-converter
+This is the directory that should be packaged, which can be done by first checking out the code, then go to that directory in a terminal and run the command: `maven:package`
+
+Each subdirectory of the repository's parent directory is a library itself. These libraries should be released and deployed to the new EBI Nexus, as listed in the POM files.
+
+If a dependency is not present in Nexus, this will prevent the converter tool being built. This would be a mistake and it will need to be released properly. For the immediate-term such a library will need to be installed to your local machine manually with Maven, e.g. for the converter-common library dependency under https://github.com/PRIDE-Toolsuite/pride-converter-2/tree/master/converter-common first check out the code, then go to that directory in a terminal and run the command: `maven:install` This would need to be repeated for all missing dependencies.
+
 #Supported Formats
 
 Currently, PRIDE Converter 2 supports the following MS data formats:
